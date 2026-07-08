@@ -1,0 +1,16 @@
+// 注释
+doc person {
+    # id注释
+    id = 1 // 行尾注释
+    name = "Mary" // 名字
+}
+
+doc person {
+    id = 2 # 行尾注释
+    name = "John"
+}
+
+doc person {
+    id = 3
+    name = "Alice"
+}
