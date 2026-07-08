@@ -1,0 +1,73 @@
+// =========================
+// JDL example
+// =========================
+
+doc app {
+    app = "start"
+    version = "v1.1"
+    debug = true
+    max_users = 100
+
+    # date can be temporarily stored as string
+    birth = [2028 @ 4 @ 11]
+
+    tags = ["system" @ "service" @ "beta"]
+
+    database = {
+        host = "127.0.0.1"
+        port = 3306
+        user = "root"
+        password = "123456"
+        enabled = true
+    }
+
+    url = "https://192.168.0.1:5768"
+    token = "abc#123"
+    tags = ["system" @ "service" @ "beta"]
+    birth = [2028 @ 4 @ 11]
+}
+
+doc person {
+    id = 1
+    name = "Mary"
+    age = 20
+    active = true
+
+    skills = ["Rust" @ "Python" @ "Math"]
+
+    information = {
+        gender = "female"
+        city = "Changsha"
+        email = "mary@example.com"
+    }
+}
+
+doc person {
+    id = 2
+    name = "John"
+    age = 22
+    active = false
+
+    skills = ["C++" @ "Linux"]
+
+    information = {
+        gender = "male"
+        city = "Wuhan"
+        email = "john@example.com"
+    }
+}
+
+doc person {
+    id = 3
+    name = "Alice"
+    age = 19
+    active = true
+
+    skills = ["AI" @ "Vision" @ "Writing"]
+
+    information = {
+        gender = "female"
+        city = "Shenzhen"
+        email = "alice@example.com"
+    }
+}
